@@ -254,7 +254,7 @@ static void InstallDyldCallbacks()
 
 PXR_NAMESPACE_CLOSE_SCOPE
 
-#elif defined(ARCH_OS_WINDOWS)
+#elif defined(ARCH_OS_WINDOWS) && defined(ARCH_COMPILER_MSVC)
 
 #include <Windows.h>
 #include <algorithm>
