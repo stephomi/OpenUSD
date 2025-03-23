@@ -69,9 +69,9 @@ configure_file(
 install(
     FILES "${PROJECT_BINARY_DIR}/lib/cmake/pxr/pxrConfig.cmake"
     DESTINATION "lib/cmake/pxr")
-install(
-    EXPORT pxrTargets
-    DESTINATION "lib/cmake/pxr")
+# install(
+#     EXPORT pxrTargets
+#     DESTINATION "lib/cmake/pxr")
 
 if (PXR_ENABLE_ROOT_PXRCONFIG)
     message(DEPRECATION "Package root `pxrConfig.cmake` is deprecated.")

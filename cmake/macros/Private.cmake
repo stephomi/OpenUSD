@@ -300,6 +300,10 @@ function(_install_resource_files NAME pluginInstallPrefix pluginToLibraryPath)
             DESTINATION ${installDestination}
             RENAME ${destFileName}
         )
+        file(GENERATE
+            OUTPUT "${PROJECT_BINARY_DIR}/install/${resourcesPath}/${dirPath}/${destFileName}"
+            INPUT "${resourceFile}"
+        )
     endforeach()
 
 endfunction() # _install_resource_files
